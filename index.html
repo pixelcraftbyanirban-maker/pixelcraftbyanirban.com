@@ -59,6 +59,544 @@
   </div>
 
   <!-- ============================================
+       HOW I DESIGN SYSTEM — INDEPENDENT PAGE
+       ============================================ -->
+  <div id="how-i-design-page" class="independent-page" role="region" aria-label="How I Design System">
+    <!-- Header for Independent Design System Page -->
+    <header class="design-system-header" id="design-system-header">
+      <div class="container design-system-header__inner">
+        <div class="design-system-header__brand">
+          <span class="design-system-header__name">Anirban Kumar Sarkar</span>
+          <span class="design-system-header__badge">HOW I DESIGN // SYSTEM</span>
+        </div>
+        <div class="design-system-header__actions">
+          <button type="button" class="theme-toggle theme-toggle--ds" id="theme-toggle-ds" aria-label="Switch Theme" title="Toggle Light/Dark Theme">
+            <span class="theme-toggle__track">
+              <span class="theme-toggle__thumb">
+                <svg class="theme-icon theme-icon--moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                <svg class="theme-icon theme-icon--sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+              </span>
+            </span>
+          </button>
+          <button type="button" class="btn-enter-website-nav enter-website-btn" id="btn-enter-website-header" aria-label="Enter Main Website">
+            <span>ENTER WEBSITE</span>
+            <svg class="btn-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="philosophy-main">
+      <!-- HERO -->
+      <section id="ds-hero" class="philosophy-hero">
+        <div class="container philosophy-hero__container">
+          <p class="section-label philosophy-hero__eyebrow" data-reveal="fade-up">HOW I DESIGN // 01</p>
+          <h1 class="philosophy-hero__title" data-reveal="fade-up" data-reveal-delay="100">
+            I DON'T ASK AI WHAT TO THINK.<br>
+            <span class="highlight--terracotta">I ASK IT TO HELP ME BUILD WHAT I THINK.</span>
+          </h1>
+          <p class="philosophy-hero__lead" data-reveal="fade-up" data-reveal-delay="200">
+            Good design begins with understanding, questioning and making informed decisions. AI is part of my toolkit—not the source of my thinking.
+          </p>
+          <div class="philosophy-hero__cta" data-reveal="fade-up" data-reveal-delay="300">
+            <button type="button" class="btn btn-primary btn-enter-hero enter-website-btn" id="btn-enter-website-hero">
+              <span>ENTER WEBSITE</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+            <a href="#ds-process" class="btn btn-secondary philosophy-cta-btn">
+              <span>EXPLORE MY PROCESS</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <polyline points="19 12 12 19 5 12"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 02: POSITION -->
+      <section id="ds-position" class="philosophy-position">
+        <div class="container">
+          <div class="philosophy-section__header">
+            <p class="section-label" data-reveal="fade-up">MY POSITION // 02</p>
+            <h2 class="philosophy-section__title" data-reveal="fade-up" data-reveal-delay="100">AI IS MY TOOL. THINKING IS MY RESPONSIBILITY.</h2>
+            <p class="philosophy-section__subtitle" data-reveal="fade-up" data-reveal-delay="150">
+              A clear delineation of responsibility: human-led discovery, empathy, and strategic judgment dictate the direction; AI-assisted execution multiplies speed and prototype velocity.
+            </p>
+          </div>
+
+          <div class="position-triptych" role="region" aria-label="Think, Decide, Execute Framework">
+            <!-- THINK -->
+            <article class="glass-card position-card" data-reveal="fade-up" data-reveal-delay="150">
+              <div class="position-card__header">
+                <h3 class="position-card__title">THINK</h3>
+                <span class="position-badge position-badge--human">HUMAN-LED</span>
+              </div>
+              <p class="position-card__lead">Understand the problem before touching the interface.</p>
+              <ul class="position-card__list">
+                <li class="position-card__item"><span class="position-card__item-dot" aria-hidden="true"></span><span>Question assumptions.</span></li>
+                <li class="position-card__item"><span class="position-card__item-dot" aria-hidden="true"></span><span>Understand the user.</span></li>
+                <li class="position-card__item"><span class="position-card__item-dot" aria-hidden="true"></span><span>Identify the actual problem.</span></li>
+                <li class="position-card__item"><span class="position-card__item-dot" aria-hidden="true"></span><span>Explore the context.</span></li>
+              </ul>
+            </article>
+
+            <!-- DECIDE -->
+            <article class="glass-card position-card" data-reveal="fade-up" data-reveal-delay="250">
+              <div class="position-card__header">
+                <h3 class="position-card__title">DECIDE</h3>
+                <span class="position-badge position-badge--human">HUMAN-LED</span>
+              </div>
+              <p class="position-card__lead">Make choices based on context, evidence and reasoning.</p>
+              <ul class="position-card__list">
+                <li class="position-card__item"><span class="position-card__item-dot" aria-hidden="true"></span><span>Interpret research.</span></li>
+                <li class="position-card__item"><span class="position-card__item-dot" aria-hidden="true"></span><span>Establish priorities.</span></li>
+                <li class="position-card__item"><span class="position-card__item-dot" aria-hidden="true"></span><span>Define direction.</span></li>
+                <li class="position-card__item"><span class="position-card__item-dot" aria-hidden="true"></span><span>Make informed decisions.</span></li>
+              </ul>
+            </article>
+
+            <!-- EXECUTE -->
+            <article class="glass-card position-card position-card--ai" data-reveal="fade-up" data-reveal-delay="350">
+              <div class="position-card__header">
+                <h3 class="position-card__title">EXECUTE</h3>
+                <span class="position-badge position-badge--ai">AI-ASSISTED</span>
+              </div>
+              <p class="position-card__lead">Turn ideas into tangible experiences.</p>
+              <ul class="position-card__list">
+                <li class="position-card__item"><span class="position-card__item-dot" aria-hidden="true"></span><span>Prototype.</span></li>
+                <li class="position-card__item"><span class="position-card__item-dot" aria-hidden="true"></span><span>Build.</span></li>
+                <li class="position-card__item"><span class="position-card__item-dot" aria-hidden="true"></span><span>Iterate.</span></li>
+                <li class="position-card__item"><span class="position-card__item-dot" aria-hidden="true"></span><span>Automate.</span></li>
+                <li class="position-card__item"><span class="position-card__item-dot" aria-hidden="true"></span><span>Explore possibilities.</span></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 03: PROCESS METHODOLOGY -->
+      <section id="ds-process" class="philosophy-process">
+        <div class="container">
+          <div class="philosophy-section__header">
+            <p class="section-label" data-reveal="fade-up">MY PROCESS // 03</p>
+            <h2 class="philosophy-section__title" data-reveal="fade-up" data-reveal-delay="100">FROM QUESTIONS TO SOLUTIONS.</h2>
+            <p class="philosophy-section__subtitle" data-reveal="fade-up" data-reveal-delay="150">
+              A progressive, interactive six-stage design methodology. Click any stage to explore its objectives, methods, and strategic considerations.
+            </p>
+          </div>
+
+          <div class="process-timeline" role="region" aria-label="Interactive six-stage design methodology">
+            <!-- STAGE 01 — QUESTION -->
+            <article class="process-stage-card is-active" data-step="1" tabindex="0" role="button" aria-expanded="true" aria-label="Toggle Stage 01: Question" data-reveal="fade-up" data-reveal-delay="100">
+              <div class="process-stage-card__header">
+                <div class="process-stage-card__left">
+                  <span class="process-stage-card__num" aria-hidden="true">01</span>
+                  <div class="process-stage-card__titles">
+                    <span class="process-stage-card__step-name">STAGE 01 — QUESTION</span>
+                    <h3 class="process-stage-card__title">Question the problem.</h3>
+                  </div>
+                </div>
+                <div class="process-stage-card__right">
+                  <span class="process-stage-badge">HUMAN-LED</span>
+                  <div class="process-stage-card__toggle-icon" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </div>
+                </div>
+              </div>
+              <div class="process-stage-card__content">
+                <div class="process-stage-card__inner">
+                  <div class="process-stage-card__body">
+                    <p class="process-stage-card__desc">
+                      I don't begin with a solution. I begin by understanding whether the problem we're trying to solve is actually the problem worth solving.
+                    </p>
+                    <div>
+                      <h4 class="process-stage-card__points-title">Core Actions</h4>
+                      <ul class="process-stage-card__points">
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Challenge assumptions.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Define the problem space.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Identify the people involved.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Establish initial hypotheses.</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- STAGE 02 — INVESTIGATE -->
+            <article class="process-stage-card" data-step="2" tabindex="0" role="button" aria-expanded="false" aria-label="Toggle Stage 02: Investigate" data-reveal="fade-up" data-reveal-delay="150">
+              <div class="process-stage-card__header">
+                <div class="process-stage-card__left">
+                  <span class="process-stage-card__num" aria-hidden="true">02</span>
+                  <div class="process-stage-card__titles">
+                    <span class="process-stage-card__step-name">STAGE 02 — INVESTIGATE</span>
+                    <h3 class="process-stage-card__title">Understand the context.</h3>
+                  </div>
+                </div>
+                <div class="process-stage-card__right">
+                  <span class="process-stage-badge">HUMAN-LED</span>
+                  <div class="process-stage-card__toggle-icon" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </div>
+                </div>
+              </div>
+              <div class="process-stage-card__content">
+                <div class="process-stage-card__inner">
+                  <div class="process-stage-card__body">
+                    <p class="process-stage-card__desc">
+                      I investigate the users, their behaviour, the market and the constraints that influence the problem.
+                    </p>
+                    <div>
+                      <h4 class="process-stage-card__points-title">Core Actions</h4>
+                      <ul class="process-stage-card__points">
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>User research.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Competitive analysis.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Observation.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Constraint identification.</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- STAGE 03 — HYPOTHESIZE -->
+            <article class="process-stage-card" data-step="3" tabindex="0" role="button" aria-expanded="false" aria-label="Toggle Stage 03: Hypothesize" data-reveal="fade-up" data-reveal-delay="200">
+              <div class="process-stage-card__header">
+                <div class="process-stage-card__left">
+                  <span class="process-stage-card__num" aria-hidden="true">03</span>
+                  <div class="process-stage-card__titles">
+                    <span class="process-stage-card__step-name">STAGE 03 — HYPOTHESIZE</span>
+                    <h3 class="process-stage-card__title">Explore possibilities.</h3>
+                  </div>
+                </div>
+                <div class="process-stage-card__right">
+                  <span class="process-stage-badge">HUMAN-LED</span>
+                  <div class="process-stage-card__toggle-icon" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </div>
+                </div>
+              </div>
+              <div class="process-stage-card__content">
+                <div class="process-stage-card__inner">
+                  <div class="process-stage-card__body">
+                    <p class="process-stage-card__desc">
+                      Design begins by asking what if. I explore multiple ideas and alternative perspectives before committing to a single direction.
+                    </p>
+                    <div>
+                      <h4 class="process-stage-card__points-title">Core Actions</h4>
+                      <ul class="process-stage-card__points">
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Ideation.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Scenario exploration.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Conceptual mapping.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Creative exploration.</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- STAGE 04 — FRAME -->
+            <article class="process-stage-card" data-step="4" tabindex="0" role="button" aria-expanded="false" aria-label="Toggle Stage 04: Frame" data-reveal="fade-up" data-reveal-delay="250">
+              <div class="process-stage-card__header">
+                <div class="process-stage-card__left">
+                  <span class="process-stage-card__num" aria-hidden="true">04</span>
+                  <div class="process-stage-card__titles">
+                    <span class="process-stage-card__step-name">STAGE 04 — FRAME</span>
+                    <h3 class="process-stage-card__title">Define the approach.</h3>
+                  </div>
+                </div>
+                <div class="process-stage-card__right">
+                  <span class="process-stage-badge">HUMAN-LED</span>
+                  <div class="process-stage-card__toggle-icon" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </div>
+                </div>
+              </div>
+              <div class="process-stage-card__content">
+                <div class="process-stage-card__inner">
+                  <div class="process-stage-card__body">
+                    <p class="process-stage-card__desc">
+                      From broad exploration to focused direction. I synthesize research and establish principles that will guide the design.
+                    </p>
+                    <div>
+                      <h4 class="process-stage-card__points-title">Core Actions</h4>
+                      <ul class="process-stage-card__points">
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Information architecture.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Design principles.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>User flows.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Strategic framing.</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- STAGE 05 — DESIGN -->
+            <article class="process-stage-card" data-step="5" tabindex="0" role="button" aria-expanded="false" aria-label="Toggle Stage 05: Design" data-reveal="fade-up" data-reveal-delay="300">
+              <div class="process-stage-card__header">
+                <div class="process-stage-card__left">
+                  <span class="process-stage-card__num" aria-hidden="true">05</span>
+                  <div class="process-stage-card__titles">
+                    <span class="process-stage-card__step-name">STAGE 05 — DESIGN</span>
+                    <h3 class="process-stage-card__title">Shape the solution.</h3>
+                  </div>
+                </div>
+                <div class="process-stage-card__right">
+                  <span class="process-stage-badge">HUMAN-LED</span>
+                  <div class="process-stage-card__toggle-icon" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </div>
+                </div>
+              </div>
+              <div class="process-stage-card__content">
+                <div class="process-stage-card__inner">
+                  <div class="process-stage-card__body">
+                    <p class="process-stage-card__desc">
+                      Here ideas become interface, interaction and brand. Every visual decision is connected back to the problem being solved.
+                    </p>
+                    <div>
+                      <h4 class="process-stage-card__points-title">Core Actions</h4>
+                      <ul class="process-stage-card__points">
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Wireframing.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Interaction design.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Visual design.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Prototyping.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Testing and iteration.</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- STAGE 06 — EXECUTE -->
+            <article class="process-stage-card" data-step="6" tabindex="0" role="button" aria-expanded="false" aria-label="Toggle Stage 06: Execute" data-reveal="fade-up" data-reveal-delay="350">
+              <div class="process-stage-card__header">
+                <div class="process-stage-card__left">
+                  <span class="process-stage-card__num" aria-hidden="true">06</span>
+                  <div class="process-stage-card__titles">
+                    <span class="process-stage-card__step-name">STAGE 06 — EXECUTE</span>
+                    <h3 class="process-stage-card__title">Accelerate the process.</h3>
+                  </div>
+                </div>
+                <div class="process-stage-card__right">
+                  <span class="process-stage-badge process-stage-badge--ai">AI-ASSISTED</span>
+                  <div class="process-stage-card__toggle-icon" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                  </div>
+                </div>
+              </div>
+              <div class="process-stage-card__content">
+                <div class="process-stage-card__inner">
+                  <div class="process-stage-card__body">
+                    <p class="process-stage-card__desc">
+                      This is where AI and modern tools become powerful. I use technology to accelerate production, explore alternatives, prototype and refine—while retaining control over the decisions.
+                    </p>
+                    <div>
+                      <h4 class="process-stage-card__points-title">Core Actions</h4>
+                      <ul class="process-stage-card__points">
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>AI-assisted prototyping.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Code generation.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Visual exploration.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Workflow automation.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Rapid iteration.</span></li>
+                        <li class="process-stage-card__point"><span class="process-stage-card__point-icon" aria-hidden="true">✦</span><span>Development assistance.</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 04: COMPARISON -->
+      <section id="ds-comparison" class="philosophy-comparison">
+        <div class="container">
+          <div class="philosophy-section__header">
+            <p class="section-label" data-reveal="fade-up">HUMAN DECISIONS / MACHINE EXECUTION // 04</p>
+            <h2 class="philosophy-section__title" data-reveal="fade-up" data-reveal-delay="100">THE BALANCE OF INTELLIGENCE.</h2>
+            <p class="philosophy-section__subtitle" data-reveal="fade-up" data-reveal-delay="150">
+              Understanding where human agency creates irreplaceable value, and where AI acceleration unlocks unprecedented execution speed.
+            </p>
+          </div>
+
+          <div class="comparison-grid" role="region" aria-label="Human Agency vs Machine Execution Comparison">
+            <!-- Left Column: HUMAN AGENCY -->
+            <article class="glass-card comparison-card comparison-card--human" data-reveal="fade-up" data-reveal-delay="200">
+              <span class="comparison-card__tag">HUMAN INTELLIGENCE // LEADERSHIP</span>
+              <h3 class="comparison-card__title">HUMAN AGENCY</h3>
+              <p class="comparison-card__subtitle">Where intuition, empathy, and strategic judgment govern the process.</p>
+              <ul class="comparison-card__list">
+                <li class="comparison-card__item">
+                  <span class="comparison-card__item-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  </span>
+                  <span>Deep empathy &amp; genuine human connection.</span>
+                </li>
+                <li class="comparison-card__item">
+                  <span class="comparison-card__item-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  </span>
+                  <span>Nuanced contextual understanding &amp; cultural critique.</span>
+                </li>
+                <li class="comparison-card__item">
+                  <span class="comparison-card__item-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  </span>
+                  <span>Ethical responsibility &amp; purposeful design choices.</span>
+                </li>
+                <li class="comparison-card__item">
+                  <span class="comparison-card__item-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  </span>
+                  <span>Strategic problem framing &amp; question architecture.</span>
+                </li>
+                <li class="comparison-card__item">
+                  <span class="comparison-card__item-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  </span>
+                  <span>Original aesthetic taste &amp; intentional art direction.</span>
+                </li>
+                <li class="comparison-card__item">
+                  <span class="comparison-card__item-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  </span>
+                  <span>Creative intuition beyond statistical patterns.</span>
+                </li>
+                <li class="comparison-card__item">
+                  <span class="comparison-card__item-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  </span>
+                  <span>Translating ambiguous business goals into clear vision.</span>
+                </li>
+                <li class="comparison-card__item">
+                  <span class="comparison-card__item-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  </span>
+                  <span>Final accountability for every deployed pixel and line of code.</span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- Right Column: MACHINE EXECUTION -->
+            <article class="glass-card comparison-card comparison-card--machine" data-reveal="fade-up" data-reveal-delay="300">
+              <span class="comparison-card__tag">MACHINE CAPABILITY // ACCELERATION</span>
+              <h3 class="comparison-card__title">MACHINE EXECUTION</h3>
+              <p class="comparison-card__subtitle">Where computational speed, iteration, and automation amplify output.</p>
+              <ul class="comparison-card__list">
+                <li class="comparison-card__item">
+                  <span class="comparison-card__item-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                  </span>
+                  <span>Rapid prototype generation &amp; layout variations.</span>
+                </li>
+                <li class="comparison-card__item">
+                  <span class="comparison-card__item-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                  </span>
+                  <span>Boilerplate code, scaffolding &amp; component structures.</span>
+                </li>
+                <li class="comparison-card__item">
+                  <span class="comparison-card__item-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                  </span>
+                  <span>Synthesizing large datasets &amp; user interview transcripts.</span>
+                </li>
+                <li class="comparison-card__item">
+                  <span class="comparison-card__item-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                  </span>
+                  <span>Exploring high-volume typography and color palettes.</span>
+                </li>
+                <li class="comparison-card__item">
+                  <span class="comparison-card__item-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                  </span>
+                  <span>Workflow automation &amp; repetitive design tasks.</span>
+                </li>
+                <li class="comparison-card__item">
+                  <span class="comparison-card__item-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                  </span>
+                  <span>Stress-testing edge cases &amp; boundary interactions.</span>
+                </li>
+                <li class="comparison-card__item">
+                  <span class="comparison-card__item-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                  </span>
+                  <span>Compressing iteration cycles from days to minutes.</span>
+                </li>
+                <li class="comparison-card__item">
+                  <span class="comparison-card__item-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                  </span>
+                  <span>Freeing cognitive bandwidth for higher-order strategy.</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 05: ENTER PORTFOLIO WEBSITE -->
+      <section id="ds-enter" class="philosophy-cta-section">
+        <div class="container">
+          <div class="glass-panel philosophy-cta-panel" data-reveal="fade-up">
+            <p class="section-label">EXPERIENCE THE WORK // 05</p>
+            <h2 class="philosophy-cta__title">Ready to explore how this thinking translates into reality?</h2>
+            <p class="philosophy-cta__desc">
+              Explore end-to-end product design, brand identity systems, interactive prototypes, and production frontend code across selected case studies.
+            </p>
+            <div class="philosophy-cta__actions">
+              <button type="button" class="btn btn-primary enter-website-btn" id="btn-enter-website-bottom">
+                <span>ENTER WEBSITE</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Floating Bottom Action Bar -->
+    <aside class="design-system-floating-bar" id="design-system-floating-bar" aria-label="Enter website floating action">
+      <div class="design-system-floating-bar__inner">
+        <div class="floating-bar-info">
+          <span class="floating-bar-dot" aria-hidden="true"></span>
+          <span class="floating-bar-title">HOW I DESIGN SYSTEM</span>
+        </div>
+        <button type="button" class="btn-floating-enter enter-website-btn" id="btn-enter-website-floating" aria-label="Enter Main Website">
+          <span>ENTER WEBSITE</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ============================================
+       MAIN PORTFOLIO WEBSITE (SAME AS BEFORE)
+       ============================================ -->
+  <div id="main-portfolio-website" class="main-portfolio-website is-hidden">
+
+  <!-- ============================================
        NAVBAR
        ============================================ -->
   <header class="navbar" id="navbar">
@@ -69,7 +607,7 @@
           <li><a href="#home" class="nav-link nav-link--active">Home</a></li>
           <li><a href="#work" class="nav-link">Work</a></li>
           <li><a href="#process" class="nav-link">Process</a></li>
-          <li><a href="/how-i-think" class="nav-link">HOW I THINK</a></li>
+          <li><button type="button" class="nav-link nav-link--ds-toggle" id="nav-open-ds-btn">HOW I DESIGN</button></li>
           <li><a href="#playground" class="nav-link">Playground</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
           <li class="nav-cv-dropdown" id="nav-cv-dropdown">
@@ -146,7 +684,7 @@
         <li><a href="#home" class="mobile-menu__link">Home</a></li>
         <li><a href="#work" class="mobile-menu__link">Work</a></li>
         <li><a href="#process" class="mobile-menu__link">Process</a></li>
-        <li><a href="/how-i-think" class="mobile-menu__link">HOW I THINK</a></li>
+        <li><button type="button" class="mobile-menu__link mobile-menu__link--ds-toggle" id="mobile-nav-open-ds-btn">HOW I DESIGN</button></li>
         <li><a href="#playground" class="mobile-menu__link">Playground</a></li>
         <li><a href="#contact" class="mobile-menu__link">Contact</a></li>
         <li class="mobile-menu__divider" aria-hidden="true"></li>
@@ -469,10 +1007,10 @@
               How I combine visual research, creative direction, brand systems, and user-centered design to transform complex briefs into compelling, production-ready deliverables.
             </p>
             <div class="process-philosophy-cta" data-reveal="fade-up" data-reveal-delay="180">
-              <a href="/how-i-think" class="btn-how-i-think">
-                <span>HOW I THINK</span>
+              <button type="button" class="btn-how-i-think" id="process-open-ds-btn">
+                <span>HOW I DESIGN</span>
                 <span class="btn-arrow" aria-hidden="true">↗</span>
-              </a>
+              </button>
             </div>
           </div>
           <div class="process-section__controls" data-reveal="fade-up" data-reveal-delay="200" aria-label="Process carousel controls">
@@ -1611,6 +2149,8 @@
       <polyline points="18 15 12 9 6 15"></polyline>
     </svg>
   </button>
+
+  </div> <!-- end #main-portfolio-website -->
 
   <script src="script.js" defer></script>
 </body>

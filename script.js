@@ -472,6 +472,14 @@ document.addEventListener('DOMContentLoaded', () => {
     if (metaThemeColor) {
       metaThemeColor.setAttribute('content', isLight ? '#FEFDF8' : '#07080C');
     }
+
+    // 5. Design System Page Switch Button
+    const themeToggleDS = document.getElementById('theme-toggle-ds');
+    if (themeToggleDS) {
+      themeToggleDS.setAttribute('aria-checked', isLight ? 'true' : 'false');
+      themeToggleDS.setAttribute('aria-label', nextThemeLabel);
+      themeToggleDS.setAttribute('title', nextThemeLabel);
+    }
   };
 
   const setTheme = (theme, save = true) => {
@@ -766,16 +774,24 @@ document.addEventListener('DOMContentLoaded', () => {
         animFrameId = requestAnimationFrame(stepMovement);
       }
     };
+    window.startSidewiseMovement = startSidewiseMovement;
+
+    const safeStartSidewiseMovement = () => {
+      const mainSite = document.getElementById('main-portfolio-website');
+      if (!mainSite || !mainSite.classList.contains('is-hidden')) {
+        startSidewiseMovement();
+      }
+    };
 
     // Trigger sidewise movement after page loading
     if (prefersReducedMotion || !document.getElementById('page-loader')) {
-      setTimeout(startSidewiseMovement, 400);
+      setTimeout(safeStartSidewiseMovement, 400);
     } else {
       window.addEventListener('page-ready', () => {
-        setTimeout(startSidewiseMovement, 200);
+        setTimeout(safeStartSidewiseMovement, 200);
       }, { once: true });
       // Fallback
-      setTimeout(startSidewiseMovement, 1800);
+      setTimeout(safeStartSidewiseMovement, 1800);
     }
 
     // Hover & focus handling (pause on hover/focus so user can read)
@@ -2387,12 +2403,24 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   };
 
+  const safeHeroEntrance = () => {
+    const mainSite = document.getElementById('main-portfolio-website');
+    if (!mainSite || !mainSite.classList.contains('is-hidden')) {
+      triggerHeroEntrance();
+    }
+  };
+
   if (prefersReducedMotion || !document.getElementById('page-loader')) {
-    triggerHeroEntrance();
+    safeHeroEntrance();
   } else {
-    window.addEventListener('page-ready', triggerHeroEntrance, { once: true });
-    // Safety fallback
-    setTimeout(triggerHeroEntrance, 1600);
+    window.addEventListener('page-ready', safeHeroEntrance, { once: true });
+    // Safety fallback only if main site is visible
+    setTimeout(() => {
+      const mainSite = document.getElementById('main-portfolio-website');
+      if (mainSite && !mainSite.classList.contains('is-hidden')) {
+        triggerHeroEntrance();
+      }
+    }, 1600);
   }
 
   // Scroll reading progress bar
@@ -3347,5 +3375,179 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   }
+
+  /* ============================================
+     15. "HOW I DESIGN" INDEPENDENT PAGE & VIEW CONTROLLER
+     ============================================ */
+  const designSystemPage = document.getElementById('how-i-design-page');
+  const mainPortfolioWebsite = document.getElementById('main-portfolio-website');
+  const enterWebsiteBtns = document.querySelectorAll('.enter-website-btn');
+  const navOpenDsBtn = document.getElementById('nav-open-ds-btn');
+  const mobileNavOpenDsBtn = document.getElementById('mobile-nav-open-ds-btn');
+  const processOpenDsBtn = document.getElementById('process-open-ds-btn');
+  const themeToggleDS = document.getElementById('theme-toggle-ds');
+
+  // Wire up theme toggle on the Design System page
+  if (themeToggleDS) {
+    themeToggleDS.addEventListener('click', toggleTheme);
+  }
+
+  // Reveal elements on the independent Design System page
+  const revealDesignSystemElements = () => {
+    if (!designSystemPage) return;
+    const reveals = designSystemPage.querySelectorAll('[data-reveal]');
+    reveals.forEach((el, index) => {
+      setTimeout(() => {
+        el.classList.add('is-revealed');
+      }, index * 35);
+    });
+  };
+
+  // Transition into the main portfolio website
+  const enterPortfolioWebsite = (targetHash = '#home') => {
+    if (!designSystemPage || !mainPortfolioWebsite) return;
+
+    // Smooth exit animation
+    designSystemPage.classList.add('is-exiting');
+
+    setTimeout(() => {
+      designSystemPage.classList.add('is-hidden');
+      designSystemPage.classList.remove('is-exiting');
+
+      mainPortfolioWebsite.classList.remove('is-hidden');
+      mainPortfolioWebsite.classList.add('is-entering');
+
+      // Scroll to top or specified hash section
+      if (targetHash && targetHash !== '#home' && targetHash !== '#portfolio') {
+        const targetEl = document.querySelector(targetHash);
+        if (targetEl) {
+          targetEl.scrollIntoView({ behavior: 'smooth' });
+        } else {
+          window.scrollTo({ top: 0, behavior: 'instant' });
+        }
+      } else {
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }
+
+      // Synchronize custom momentum scroll state
+      if (typeof syncScrollState === 'function') {
+        syncScrollState();
+      }
+
+      // Trigger hero entrance animations
+      triggerHeroEntrance();
+
+      // Ensure deck stack coordinates are recalculated if needed
+      if (projectsGrid && projectsGrid.classList.contains('is-stacked')) {
+        updateDeckStackCoordinates();
+      }
+
+      // Start sidewise carousel movement
+      if (typeof window.startSidewiseMovement === 'function') {
+        window.startSidewiseMovement();
+      }
+
+      // Update navbar scroll state
+      if (typeof handleNavScroll === 'function') {
+        handleNavScroll();
+      }
+
+      // Push history state so back button returns to the design system page
+      try {
+        history.pushState({ view: 'portfolio' }, '', targetHash || '#portfolio');
+      } catch (e) {}
+
+      setTimeout(() => {
+        mainPortfolioWebsite.classList.remove('is-entering');
+      }, 450);
+    }, 280);
+  };
+
+  // Re-open Design System page from within the main website
+  const showDesignSystemPage = () => {
+    if (!designSystemPage || !mainPortfolioWebsite) return;
+
+    mainPortfolioWebsite.classList.add('is-hidden');
+    designSystemPage.classList.remove('is-hidden', 'is-exiting');
+
+    window.scrollTo({ top: 0, behavior: 'instant' });
+    if (typeof syncScrollState === 'function') {
+      syncScrollState();
+    }
+
+    revealDesignSystemElements();
+
+    try {
+      history.pushState({ view: 'design-system' }, '', '#how-i-design');
+    } catch (e) {}
+  };
+
+  // Attach Enter Website click listeners to all entry triggers
+  enterWebsiteBtns.forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      enterPortfolioWebsite('#home');
+    });
+  });
+
+  // Attach nav buttons to reopen Design System page
+  if (navOpenDsBtn) {
+    navOpenDsBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      showDesignSystemPage();
+    });
+  }
+
+  if (mobileNavOpenDsBtn) {
+    mobileNavOpenDsBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      // Close mobile drawer if open
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileMenu && mobileMenu.classList.contains('mobile-menu--open')) {
+        const mobileToggle = document.getElementById('mobile-menu-toggle');
+        if (mobileToggle) mobileToggle.click();
+      }
+      showDesignSystemPage();
+    });
+  }
+
+  if (processOpenDsBtn) {
+    processOpenDsBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      showDesignSystemPage();
+    });
+  }
+
+  // Handle browser back and forward button navigation
+  window.addEventListener('popstate', (e) => {
+    const hash = window.location.hash;
+    if (hash === '#how-i-design' || hash === '' || (e.state && e.state.view === 'design-system')) {
+      showDesignSystemPage();
+    } else {
+      enterPortfolioWebsite(hash || '#home');
+    }
+  });
+
+  // Initial view determination
+  const initialHash = window.location.hash;
+  const portfolioSections = ['#home', '#work', '#process', '#playground', '#contact', '#portfolio'];
+  const wantsDirectPortfolio = portfolioSections.some(sec => initialHash.startsWith(sec));
+
+  if (wantsDirectPortfolio) {
+    // Show portfolio directly if deep linked
+    if (designSystemPage) designSystemPage.classList.add('is-hidden');
+    if (mainPortfolioWebsite) mainPortfolioWebsite.classList.remove('is-hidden');
+  } else {
+    // Default flow: How I Design system appears right after loading animation
+    if (designSystemPage) designSystemPage.classList.remove('is-hidden');
+    if (mainPortfolioWebsite) mainPortfolioWebsite.classList.add('is-hidden');
+  }
+
+  // When loader completes and page is ready:
+  window.addEventListener('page-ready', () => {
+    if (designSystemPage && !designSystemPage.classList.contains('is-hidden')) {
+      revealDesignSystemElements();
+    }
+  });
 
 }); // end DOMContentLoaded

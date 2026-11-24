@@ -8509,3 +8509,301 @@ body.modal-open {
     width: 100%;
   }
 }
+
+/* ========================================================
+   17. INDEPENDENT "HOW I DESIGN" PAGE & VIEW SWITCHER
+   ======================================================== */
+
+.independent-page {
+  display: block;
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  z-index: 20;
+  background-color: var(--bg-primary);
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.38s cubic-bezier(0.16, 1, 0.3, 1), transform 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.independent-page.is-hidden {
+  display: none !important;
+}
+
+.independent-page.is-exiting {
+  opacity: 0;
+  transform: translateY(-24px);
+  pointer-events: none;
+}
+
+.main-portfolio-website {
+  width: 100%;
+  position: relative;
+  transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.main-portfolio-website.is-hidden {
+  display: none !important;
+}
+
+.main-portfolio-website.is-entering {
+  opacity: 0;
+  animation: portfolioRevealFade 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes portfolioRevealFade {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Header for Independent Design System Page */
+.design-system-header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  padding: 16px 0;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: all 0.3s ease;
+}
+
+.design-system-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-16);
+}
+
+.design-system-header__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+}
+
+.design-system-header__name {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: var(--fs-body);
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+}
+
+.design-system-header__badge {
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(224, 106, 66, 0.15);
+  color: var(--terracotta);
+  border: 1px solid rgba(224, 106, 66, 0.3);
+}
+
+.design-system-header__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-16);
+}
+
+/* High-Impact "ENTER WEBSITE" Action Button */
+.btn-enter-website-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-8);
+  padding: 10px 22px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: var(--fs-small);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  background: linear-gradient(135deg, var(--terracotta) 0%, #E85D30 100%);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 4px 18px rgba(224, 106, 66, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  transition: all 0.25s var(--ease-spring);
+}
+
+.btn-enter-website-nav:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 28px rgba(224, 106, 66, 0.55), 0 0 20px rgba(224, 106, 66, 0.3);
+  background: linear-gradient(135deg, #E85D30 0%, #D04E22 100%);
+}
+
+.btn-enter-website-nav .btn-arrow {
+  transition: transform 0.25s var(--ease-spring);
+}
+
+.btn-enter-website-nav:hover .btn-arrow {
+  transform: translateX(4px);
+}
+
+.btn-enter-hero {
+  padding: 16px 34px !important;
+  font-size: var(--fs-body) !important;
+  box-shadow: 0 8px 30px rgba(224, 106, 66, 0.45) !important;
+  cursor: pointer;
+}
+
+.btn-enter-hero:hover {
+  box-shadow: 0 12px 38px rgba(224, 106, 66, 0.6) !important;
+  transform: translateY(-3px) scale(1.02) !important;
+}
+
+/* Floating Bottom Action Bar on Design System Page */
+.design-system-floating-bar {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 990;
+  pointer-events: auto;
+  transition: all 0.35s var(--ease-spring);
+}
+
+.design-system-floating-bar__inner {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-16);
+  padding: 8px 10px 8px 18px;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid rgba(224, 106, 66, 0.4);
+  border-radius: var(--radius-pill);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.4), 0 0 24px rgba(224, 106, 66, 0.2);
+}
+
+.floating-bar-info {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-8);
+}
+
+.floating-bar-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--terracotta);
+  box-shadow: 0 0 8px var(--terracotta);
+  animation: pulseDot 2s infinite ease-in-out;
+}
+
+@keyframes pulseDot {
+  0%, 100% { opacity: 0.6; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.3); }
+}
+
+.floating-bar-title {
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.btn-floating-enter {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  background: var(--terracotta);
+  color: #FFFFFF;
+  border: none;
+  font-family: var(--font-heading);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(224, 106, 66, 0.4);
+  transition: all 0.25s var(--ease-spring);
+}
+
+.btn-floating-enter:hover {
+  transform: translateY(-1px) scale(1.03);
+  box-shadow: 0 6px 20px rgba(224, 106, 66, 0.6);
+  background: #E85D30;
+}
+
+.btn-floating-enter svg {
+  transition: transform 0.25s var(--ease-spring);
+}
+
+.btn-floating-enter:hover svg {
+  transform: translateX(3px);
+}
+
+/* Button style overrides for nav-link button */
+button.nav-link {
+  background: none;
+  border: none;
+  font: inherit;
+  cursor: pointer;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+}
+
+button.mobile-menu__link {
+  background: none;
+  border: none;
+  font: inherit;
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+  display: block;
+}
+
+/* Light Mode Overrides for Design System Page Header & Floating Bar */
+[data-theme="light"] .design-system-header {
+  background: rgba(255, 255, 255, 0.88);
+  border-bottom: 1px solid rgba(140, 90, 130, 0.15);
+}
+
+[data-theme="light"] .design-system-header__badge {
+  background: rgba(196, 66, 26, 0.1);
+  color: #C4421A;
+  border-color: rgba(196, 66, 26, 0.25);
+}
+
+[data-theme="light"] .design-system-floating-bar__inner {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(196, 66, 26, 0.35);
+  box-shadow: 0 12px 36px rgba(140, 90, 130, 0.18), 0 0 20px rgba(196, 66, 26, 0.15);
+}
+
+[data-theme="light"] .floating-bar-title {
+  color: #4A4A5A;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .design-system-header__badge {
+    display: none;
+  }
+  .design-system-floating-bar {
+    bottom: 16px;
+    width: calc(100% - 32px);
+    max-width: 360px;
+  }
+  .design-system-floating-bar__inner {
+    justify-content: space-between;
+    width: 100%;
+  }
+}
