@@ -57,6 +57,13 @@ document.addEventListener('DOMContentLoaded', () => {
     '(prefers-reduced-motion: reduce)'
   ).matches;
 
+  // Seamless fallback for local file:// testing
+  if (window.location.protocol === 'file:') {
+    document.querySelectorAll('a[href="/how-i-think"]').forEach(link => {
+      link.setAttribute('href', 'how-i-think.html');
+    });
+  }
+
   /* ============================================
      1. NAVBAR — scroll behaviour
      ============================================ */
@@ -3313,5 +3320,32 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
   });
+
+  /* ============================================
+     14. "HOW I THINK" — INTERACTIVE STAGE ACCORDION
+     ============================================ */
+  const stageCards = document.querySelectorAll('.process-stage-card');
+  if (stageCards.length > 0) {
+    stageCards.forEach(card => {
+      const toggleStage = () => {
+        const isActive = card.classList.contains('is-active');
+        card.classList.toggle('is-active', !isActive);
+        card.setAttribute('aria-expanded', !isActive ? 'true' : 'false');
+      };
+
+      card.addEventListener('click', (e) => {
+        // Prevent toggle if clicking inside links or buttons other than toggle icon
+        if (e.target.closest('a, button')) return;
+        toggleStage();
+      });
+
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          toggleStage();
+        }
+      });
+    });
+  }
 
 }); // end DOMContentLoaded
