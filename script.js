@@ -946,7 +946,7 @@ document.addEventListener('DOMContentLoaded', () => {
       ],
       tools: ['Illustrator', 'InDesign', 'Photoshop', 'Brand Strategy', 'Logo Design'],
       thumbnail: 'assets/projects/branding-triveda.jpg',
-      link: 'https://www.behance.net/gallery/260223613/Triveda-supplementary-brand-for-women-health/modules/1526063841'
+      link: 'https://www.behance.net/gallery/260223613/Triveda-supplementary-brand-for-women-health'
     },
     {
       id: 'mittika-brand',
@@ -989,7 +989,7 @@ document.addEventListener('DOMContentLoaded', () => {
       ],
       tools: ['Illustrator', 'Figma', 'Brand Guidelines', 'Technical Branding', 'Typography'],
       thumbnail: 'assets/projects/branding-forgeos.jpg',
-      link: 'https://www.behance.net/gallery/260223151/ForgeOS-SaaS-MES-system/modules/1526060463'
+      link: 'https://www.behance.net/gallery/260223151/ForgeOS-SaaS-MES-system'
     },
     {
       id: 'dhruvolt-brand',
