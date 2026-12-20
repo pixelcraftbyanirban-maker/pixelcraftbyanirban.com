@@ -920,12 +920,11 @@ document.addEventListener('DOMContentLoaded', () => {
      ============================================ */
   const projects = [
     // ============================================
-    // SECTION 1: BRANDING (5 Projects)
-    // a. Triveda
-    // b. Mittika
-    // c. Wave
+    // SECTION 1: BRANDING (4 Projects)
+    // a. Mittika
+    // b. Triveda
+    // c. Dhruvolt
     // d. ForgeOS
-    // e. Ecovolt
     // ============================================
     {
       id: 'triveda-brand',
@@ -946,16 +945,16 @@ document.addEventListener('DOMContentLoaded', () => {
         '80-page brand guidelines & packaging system'
       ],
       tools: ['Illustrator', 'InDesign', 'Photoshop', 'Brand Strategy', 'Logo Design'],
-      thumbnail: 'assets/projects/triveda-brand.jpg',
-      link: '#'
+      thumbnail: 'assets/projects/branding-triveda.jpg',
+      link: 'https://www.behance.net/gallery/260223613/Triveda-supplementary-brand-for-women-health/modules/1526063841'
     },
     {
       id: 'mittika-brand',
       featured: true,
       category: 'brand-identity',
-      title: 'Mittika',
+      title: 'Mittikā',
       discipline: 'Visual Identity & Cultural Branding',
-      client: 'Mittika Handlooms',
+      client: 'Mittikā Handlooms',
       role: 'Brand Identity Designer',
       tagline: 'Artisanal Indian fabric brand: earthen palette, loom-inspired symbol, packaging, and artisan-story stationery system.',
       description: 'Full branding for an Indian artisanal fabric wear brand: logo design, terracotta palette, and physical packaging suite.',
@@ -968,30 +967,10 @@ document.addEventListener('DOMContentLoaded', () => {
         'Comprehensive brand guidelines manual'
       ],
       tools: ['Illustrator', 'Figma', 'InDesign', 'Visual Identity', 'Typography'],
-      thumbnail: 'assets/projects/mittika-brand.jpg',
-      link: '#'
+      thumbnail: 'assets/projects/branding-mittika.jpg',
+      link: 'https://www.behance.net/gallery/259860585/MITTIKA-Contemporary-Indian-Textile-Brand-Identity/modules/1522988165'
     },
     {
-      id: 'wave-brand',
-      category: 'brand-identity',
-      title: 'Wave',
-      discipline: 'Event Branding & Kinetic Identity',
-      client: 'Wave Live Entertainment',
-      role: 'Brand Designer & Art Director',
-      tagline: 'Live music & cultural festival brand: dynamic audio-reactive wordmark, neon palette, festival stage credentials, and signage.',
-      description: 'Brand identity system for a 3-day music and arts festival: typography, visual motifs, and large-format environmental signage.',
-      challenge: 'Creating a unified visual system that scales effortlessly from tiny digital wristband QR codes to 40-foot main stage LED displays.',
-      solution: 'Devised a kinetic, wave-modulated typography system that expands and contracts based on acoustic frequency inputs.',
-      deliverables: [
-        'Kinetic responsive logo system & wordmark',
-        'Stage signage, wristbands, and festival passes',
-        'Animated motion graphics for stage backdrops',
-        'Digital promotional & artist announcement kits'
-      ],
-      tools: ['Illustrator', 'After Effects', 'Photoshop', 'Environmental Branding', 'Motion Design'],
-      thumbnail: 'assets/projects/eventmgmt-brand.jpg',
-      link: '#'
-    },
     {
       id: 'forgeos-brand',
       category: 'brand-identity',
@@ -1010,39 +989,36 @@ document.addEventListener('DOMContentLoaded', () => {
         'Sales enablement deck & technical whitepapers'
       ],
       tools: ['Illustrator', 'Figma', 'Brand Guidelines', 'Technical Branding', 'Typography'],
-      thumbnail: 'assets/projects/saas-landing-ux.jpg',
-      link: '#'
+      thumbnail: 'assets/projects/branding-forgeos.jpg',
+      link: 'https://www.behance.net/gallery/260223151/ForgeOS-SaaS-MES-system/modules/1526060463'
     },
     {
-      id: 'ecovolt-brand',
+      id: 'dhruvolt-brand',
       category: 'brand-identity',
-      title: 'EcoVolt',
-      discipline: 'CleanTech Brand & Visual Systems',
-      client: 'EcoVolt Clean Energy',
+      title: 'Dhruvolt',
+      discipline: 'Energy Infrastructure Brand Identity',
+      client: 'Dhruvolt Energy Systems',
       role: 'Brand Identity Designer',
-      tagline: 'Smart solar & clean energy brand: geometric sunburst logomark, corporate typography, vehicle fleet wraps, and signage.',
-      description: 'Clean energy technology branding: logo system, brand architecture, corporate stationery, and digital presence.',
-      challenge: 'Positioning a solar technology provider as an approachable consumer lifestyle brand rather than an industrial utility contractor.',
-      solution: 'Formulated a bright, optimism-focused identity pairing deep obsidian navy with electric solar amber and refined neo-grotesque typography.',
+      tagline: 'Energy systems identity built around infrastructure, connectivity, and sustainable growth.',
+      description: 'A brand identity system for Dhruvolt, an energy systems company focused on resilient infrastructure and off-grid regions.',
+      challenge: 'Creating a clear, functional identity that communicates energy infrastructure and resilience.',
+      solution: 'Built a modular symbol and bold black-and-orange wordmark around infrastructure, energy, connectivity, and growth.',
       deliverables: [
-        'Geometric sunburst logo & responsive variants',
-        'Corporate stationery, business cards & letterheads',
-        'Vehicle fleet wrap livery & field technician uniforms',
-        'Digital brand guidelines & social templates'
+        'Primary logo and brand mark',
+        'Brand identity guidelines',
+        'Energy systems visual language',
+        'Brand book presentation'
       ],
-      tools: ['Illustrator', 'InDesign', 'Photoshop', 'Brand Architecture', 'Fleet Livery'],
-      thumbnail: 'assets/projects/ecovolt-brand.jpg',
-      link: '#'
+      tools: ['Illustrator', 'Brand Strategy', 'Logo Design', 'Brand Guidelines'],
+      thumbnail: 'assets/projects/branding-dhruvolt.jpg',
+      link: 'https://www.behance.net/gallery/260230541/DHRUVOLT-ENERGY-SYSTEM/modules/1526117473'
     },
 
     // ============================================
-    // SECTION 2: UX RESEARCH & UI DESIGN (6 Projects)
-    // a. Mittika -> App & Landing Page
-    // b. Nuvera -> App & Landing Page
-    // c. Ecovolt -> App & Landing Page
-    // d. Triveda -> App & Landing Page
-    // e. Aerobharat -> 3D + Planner
-    // f. ForgeOS -> Landing page Webflow
+    // SECTION 2: APP UX & APP DESIGN (3 Projects)
+    // a. Triveda
+    // b. Dhruvolt
+    // c. Nuvera
     // ============================================
     {
       id: 'mittika-ux',
@@ -1084,8 +1060,8 @@ document.addEventListener('DOMContentLoaded', () => {
         'Figma design system with 40+ WCAG AA components'
       ],
       tools: ['Figma', 'UX Research', 'User Flows', 'Design Systems', 'Interactive Prototyping'],
-      thumbnail: 'assets/projects/nuvera.jpg',
-      link: '#'
+      thumbnail: 'assets/projects/app-nuvera.jpg',
+      link: 'https://nuvera-swart.vercel.app/'
     },
     {
       id: 'ecovolt-ux',
@@ -1126,8 +1102,30 @@ document.addEventListener('DOMContentLoaded', () => {
         'Component design tokens & microinteraction specs'
       ],
       tools: ['Figma', 'UX Research', 'Wireframing', 'UI Design', 'Design Systems'],
-      thumbnail: 'assets/projects/triveda-web.jpg',
-      link: '#'
+      thumbnail: 'assets/projects/app-triveda.jpg',
+      link: 'https://triveda-sync-ux-presentation.vercel.app/'
+    },
+    {
+      id: 'dhruvolt-ux',
+      featured: true,
+      category: 'product-design',
+      title: 'Dhruvolt',
+      discipline: 'UX Research & Mobile App Design',
+      client: 'Dhruvolt Energy Systems',
+      role: 'Product & UI Designer',
+      tagline: 'Mobile app concept for monitoring, managing, and scaling decentralized solar infrastructure.',
+      description: 'A mobile experience for Dhruvolt energy systems, designed to make remote solar infrastructure easier to monitor and manage.',
+      challenge: 'Making decentralized energy infrastructure clear and manageable for people serving remote regions.',
+      solution: 'Designed a mobile onboarding experience that introduces essential services, solar infrastructure, and the Dhruvolt system.',
+      deliverables: [
+        'Mobile app onboarding screens',
+        'Remote solar infrastructure concept',
+        'Brand-aligned app interface',
+        'Responsive screen presentation'
+      ],
+      tools: ['Figma', 'UX Research', 'Mobile UI', 'Prototyping', 'Design Systems'],
+      thumbnail: 'assets/projects/app-dhruvolt.jpg',
+      link: 'https://express-argon-g8qgysr.tmp.now/'
     },
     {
       id: 'aerobharat-ux',
@@ -1174,13 +1172,11 @@ document.addEventListener('DOMContentLoaded', () => {
     },
 
     // ============================================
-    // SECTION 3: FRONTEND & DESIGN ENGINEERING (5 Projects)
-    // "all same from branding"
-    // a. Triveda
-    // b. Mittika
-    // c. Wave
-    // d. ForgeOS
-    // e. Ecovolt
+    // SECTION 3: WEB DESIGN & DEVELOPMENT (4 Projects)
+    // a. Mittika
+    // b. Wave
+    // c. ForgeOS
+    // d. Triveda
     // ============================================
     {
       id: 'triveda-web',
@@ -1201,15 +1197,15 @@ document.addEventListener('DOMContentLoaded', () => {
         '100/100 Lighthouse performance optimization'
       ],
       tools: ['HTML5', 'CSS3 Layouts', 'Vanilla JS', 'WCAG AA', 'Responsive Design'],
-      thumbnail: 'assets/projects/triveda-web.jpg',
-      link: '#'
+      thumbnail: 'assets/projects/web-triveda.jpg',
+      link: 'https://trivedaa.netlify.app/'
     },
     {
       id: 'mittika-web',
       category: 'web-dev',
-      title: 'Mittika',
+      title: 'Mittikā',
       discipline: 'Frontend Development & Tailwind CSS',
-      client: 'Mittika Handlooms',
+      client: 'Mittikā Handlooms',
       role: 'Frontend Developer',
       tagline: 'Artisanal fabric-wear web store featuring interactive textile filter, dynamic cart, and responsive lookbook.',
       description: 'Component-driven web store prototype with fluid responsive layouts, microinteractions, and optimized image loading.',
@@ -1222,8 +1218,8 @@ document.addEventListener('DOMContentLoaded', () => {
         'Cross-browser tested mobile navigation'
       ],
       tools: ['Tailwind CSS', 'JavaScript', 'HTML5', 'Mobile Optimization', 'Component Architecture'],
-      thumbnail: 'assets/projects/mittika-web.jpg',
-      link: '#'
+      thumbnail: 'assets/projects/web-mittika.jpg',
+      link: 'https://mittika-website.vercel.app/'
     },
     {
       id: 'wave-web',
@@ -1243,8 +1239,8 @@ document.addEventListener('DOMContentLoaded', () => {
         'Performance-tuned CSS animations'
       ],
       tools: ['HTML5', 'CSS3 Grid/Flexbox', 'Vanilla JavaScript', 'Event UI', 'DOM Manipulation'],
-      thumbnail: 'assets/projects/eventmgmt-web.jpg',
-      link: '#'
+      thumbnail: 'assets/projects/web-wave.jpg',
+      link: 'https://wave-mu-ten.vercel.app/'
     },
     {
       id: 'forgeos-web',
@@ -1265,37 +1261,16 @@ document.addEventListener('DOMContentLoaded', () => {
         'SEO-optimized semantic DOM structure'
       ],
       tools: ['Webflow', 'JavaScript', 'CSS3', 'Design Engineering', 'Interactive UI'],
-      thumbnail: 'assets/projects/saas-landing-ux.jpg',
-      link: '#'
-    },
-    {
-      id: 'ecovolt-web',
-      category: 'web-dev',
-      title: 'EcoVolt',
-      discipline: 'Web Development & Solar Calculator',
-      client: 'EcoVolt Clean Energy',
-      role: 'Frontend Developer & Designer',
-      tagline: 'Interactive solar savings calculator: dynamic bill estimation, battery capacity simulation, and lead generation.',
-      description: 'Solar energy web application featuring a client-side ROI calculator, interactive sliders, and animated telemetry diagrams.',
-      challenge: 'Allowing homeowners to calculate complex tiered electricity tariffs and solar payback periods in real time without page refreshes.',
-      solution: 'Wrote a responsive JavaScript financial calculation engine that updates projected 20-year savings graphs dynamically as users slide their monthly electricity bill.',
-      deliverables: [
-        'Interactive solar ROI & payback slider tool',
-        'Real-time SVG energy generation chart',
-        'Validated solar installation consultation form',
-        'Responsive clean energy marketing pages'
-      ],
-      tools: ['JavaScript', 'CSS3 Variables', 'HTML5', 'Form Validation', 'SVG Data Charts'],
-      thumbnail: 'assets/projects/ecovolt-web.jpg',
-      link: '#'
+      thumbnail: 'assets/projects/web-forgeos.jpg',
+      link: 'https://forgeosd.netlify.app/'
     }
   ];
 
   const categoryLabels = {
     'all': 'All Featured',
-    'product-design': 'Product & UI/UX Design',
-    'brand-identity': 'Brand Identity & Packaging',
-    'web-dev': 'Frontend & Design Engineering'
+    'product-design': 'App UX & Design',
+    'brand-identity': 'Branding',
+    'web-dev': 'Web Design & Development'
   };
 
   /* ============================================
@@ -1311,6 +1286,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const categoryLabel = categoryLabels[p.category] || 'Featured Project';
     const domainText = p.discipline || p.client || categoryLabel;
     const summaryText = p.tagline || p.description;
+    const hasExternalLink = /^https?:\/\//i.test(p.link || '');
+    const projectHref = hasExternalLink ? p.link : `#case-${p.id}`;
+    const projectAction = hasExternalLink
+      ? (p.category === 'web-dev' ? 'Visit Website' : p.category === 'product-design' ? 'Explore App' : 'View on Behance')
+      : 'View Case Study';
+    const projectTarget = hasExternalLink ? 'target="_blank" rel="noopener noreferrer"' : `data-id="${p.id}"`;
 
     return `
       <div class="project-card project-card--visible project-card--revealed" data-category="${p.category}" data-id="${p.id}" style="transition-delay: ${idx * 65}ms">
@@ -1331,8 +1312,8 @@ document.addEventListener('DOMContentLoaded', () => {
             <p class="project-card__desc">${summaryText}</p>
             <div class="project-card__tools">${toolTags}</div>
             <div class="project-card__actions">
-              <a href="#case-${p.id}" class="project-card__link" data-id="${p.id}" aria-label="View case study for ${p.title}">
-                <span>View Case Study</span>
+              <a href="${projectHref}" class="project-card__link" ${projectTarget} aria-label="${projectAction} for ${p.title}">
+                <span>${projectAction}</span>
                 <span class="arrow" aria-hidden="true">&rarr;</span>
               </a>
             </div>
@@ -1346,7 +1327,21 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const filtered = (category === 'all')
       ? projects.filter(p => p.featured)
-      : projects.filter(p => p.category === category);
+      : projects.filter(p => p.category === category && (
+        category !== 'product-design' || ['triveda-ux', 'dhruvolt-ux', 'nuvera-ux'].includes(p.id)
+      ));
+    if (category === 'product-design') {
+      const appOrder = ['triveda-ux', 'dhruvolt-ux', 'nuvera-ux'];
+      filtered.sort((a, b) => appOrder.indexOf(a.id) - appOrder.indexOf(b.id));
+    }
+    if (category === 'brand-identity') {
+      const brandingOrder = ['mittika-brand', 'triveda-brand', 'dhruvolt-brand', 'forgeos-brand'];
+      filtered.sort((a, b) => brandingOrder.indexOf(a.id) - brandingOrder.indexOf(b.id));
+    }
+    if (category === 'web-dev') {
+      const webOrder = ['mittika-web', 'wave-web', 'forgeos-web', 'triveda-web'];
+      filtered.sort((a, b) => webOrder.indexOf(a.id) - webOrder.indexOf(b.id));
+    }
     const html = filtered.map((p, idx) => buildCardHTML(p, idx)).join('');
 
     // Skip animation if user prefers reduced motion
@@ -1727,12 +1722,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // If clicking a case study link, open the comprehensive case study modal
       const caseLink = e.target.closest('.project-card__link');
-      if (caseLink) {
+      if (caseLink && caseLink.hasAttribute('data-id')) {
         e.preventDefault();
         const id = caseLink.getAttribute('data-id');
         if (id) openCaseModal(id);
         return;
       }
+      if (caseLink) return;
 
       // Un-flip any other flipped card
       const currentlyFlipped = projectsGrid.querySelector('.project-card--flipped');
@@ -2179,6 +2175,9 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   }
+
+  // Keep the initial card list in sync with the active App UX & Design tab.
+  applyCategory('product-design');
 
   /* ============================================
      7b. HERO "VIEW CASE STUDIES" DROPDOWN
