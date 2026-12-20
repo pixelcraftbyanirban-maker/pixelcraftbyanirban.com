@@ -971,7 +971,6 @@ document.addEventListener('DOMContentLoaded', () => {
       link: 'https://www.behance.net/gallery/259860585/MITTIKA-Contemporary-Indian-Textile-Brand-Identity/modules/1522988165'
     },
     {
-    {
       id: 'forgeos-brand',
       category: 'brand-identity',
       title: 'ForgeOS',
