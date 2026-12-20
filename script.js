@@ -1010,7 +1010,7 @@ document.addEventListener('DOMContentLoaded', () => {
       ],
       tools: ['Illustrator', 'Brand Strategy', 'Logo Design', 'Brand Guidelines'],
       thumbnail: 'assets/projects/branding-dhruvolt.jpg',
-      link: 'https://www.behance.net/gallery/260230541/DHRUVOLT-ENERGY-SYSTEM/modules/1526117473'
+      link: 'https://www.behance.net/gallery/260230541/DHRUVOLT-ENERGY-SYSTEM'
     },
 
     // ============================================
