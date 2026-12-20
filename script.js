@@ -968,7 +968,7 @@ document.addEventListener('DOMContentLoaded', () => {
       ],
       tools: ['Illustrator', 'Figma', 'InDesign', 'Visual Identity', 'Typography'],
       thumbnail: 'assets/projects/branding-mittika.jpg',
-      link: 'https://www.behance.net/gallery/259860585/MITTIKA-Contemporary-Indian-Textile-Brand-Identity/modules/1522988165'
+      link: 'https://www.behance.net/gallery/259860585/MITTIKA-Contemporary-Indian-Textile-Brand-Identity'
     },
     {
       id: 'forgeos-brand',
