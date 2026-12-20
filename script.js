@@ -1299,7 +1299,12 @@ document.addEventListener('DOMContentLoaded', () => {
             <img src="${p.thumbnail}" alt="${p.title} — ${categoryLabel}" loading="lazy" decoding="async" width="400" height="300">
             <div class="project-card__front-overlay">
               <span class="project-card__front-badge">${categoryLabel}</span>
-              <span class="project-card__front-title">${p.title}</span>
+              <div class="project-card__front-name-row">
+                <span class="project-card__front-title">${p.title}</span>
+                ${hasExternalLink ? `<a class="project-card__front-link" href="${projectHref}" target="_blank" rel="noopener noreferrer" aria-label="${projectAction} for ${p.title}">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7"/><path d="M10 14 21 3"/><path d="M21 14v7h-7"/><path d="M3 10V3h7"/><path d="M3 14v7h7"/></svg>
+                </a>` : ''}
+              </div>
             </div>
           </div>
           <div class="project-card__back">
@@ -1718,6 +1723,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const card = e.target.closest('.project-card');
       if (!card) return;
+
+      // Let the front-face project link open without flipping the card.
+      if (e.target.closest('.project-card__front-link')) return;
 
       // If clicking a case study link, open the comprehensive case study modal
       const caseLink = e.target.closest('.project-card__link');
