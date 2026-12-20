@@ -3666,8 +3666,7 @@ body.menu-open {
   box-shadow: var(--glass-shadow-hover), var(--glass-inner-glow-hover), 0 0 28px rgba(224, 106, 66, 0.14);
 }
 
-/* 3D flip active only when cards are expanded in grid mode */
-.projects__grid:not(.is-stacked) .project-card:hover .project-card__inner,
+/* Cards flip only after a click or tap adds the flipped state. */
 .projects__grid:not(.is-stacked) .project-card--flipped .project-card__inner {
   transform: rotateY(180deg);
 }
@@ -3904,12 +3903,12 @@ body.menu-open {
   transition: opacity 250ms ease, transform 250ms ease;
 }
 
-/* Reduced motion: no flip, show back on hover via opacity */
+/* Reduced motion: show the back on click without rotating the card. */
 @media (prefers-reduced-motion: reduce) {
   .project-card__inner {
     transition: none;
   }
-  .project-card:hover .project-card__inner {
+  .project-card--flipped .project-card__inner {
     transform: none;
   }
   .project-card__back {
@@ -3917,7 +3916,7 @@ body.menu-open {
     opacity: 0;
     transition: opacity 200ms ease;
   }
-  .project-card:hover .project-card__back {
+  .project-card--flipped .project-card__back {
     opacity: 1;
   }
 }
